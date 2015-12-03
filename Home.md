@@ -22,8 +22,14 @@ The API will then return a JSON object that will describe if a User was created,
 
 # POST `/api/audio`
 
-This endpoint is used to pass audio to the VoCoNoMo. Requires the users API key in order to access. The file key must be passed as a binary string. Keys are as follows:
+This endpoint is used to pass audio to the VoCoNoMo. Requires the users API key in order to access. The file key must be passed as a binary string. Keys are as follows
  * apiKey: "8e6htyJ=="
  * fileName: "audio.wav"
  * file: (audio file converted to binary)*
+
+# POST `/api/command`
+
+This endpoint is used to pass in and save a user's commands. Requires the users API key in order to access. If a user has no commands it will create an object, otherwise it will completely overwrite any previous stored commands. Keys are as follows
+ * apiKey: "8e6htyJ=="
+ * commands: [object defined at $$]
  

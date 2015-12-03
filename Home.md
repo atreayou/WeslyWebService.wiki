@@ -17,4 +17,5 @@ This endpoint is used to register a user with the WeslyWebService. It is called 
  * lastName: "Doe"
  * email: "test@email"
  * password: "12345"
+
 The API will then return a JSON object that will describe if a User was created, and the API key for that user. Please save that Key because it is your personal key.

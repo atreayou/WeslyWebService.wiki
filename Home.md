@@ -19,3 +19,11 @@ This endpoint is used to register a user with the WeslyWebService. It is called 
  * password: "12345"
 
 The API will then return a JSON object that will describe if a User was created, and the API key for that user. Please save that Key because it is your personal key.
+
+# POST `/api/audio`
+
+This endpoint is used to pass audio to the VoCoNoMo. Requires the users API key in order to access. The file key must be passed as a binary string. Keys are as follows:
+ * apiKey: "8e6htyJ=="
+ * fileName: "audio.wav"
+ * file: (audio file converted to binary)*
+ 

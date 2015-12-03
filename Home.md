@@ -33,3 +33,12 @@ This endpoint is used to pass in and save a user's commands. Requires the users 
  * apiKey: "8e6htyJ=="
  * commands: [object defined at $$]
  
+# GET `/api/command`
+
+This endpoint is get endpoint where you pass the API key in a header with a key of apiKey. It will return a list of commands for the user. If there are no commands for the user then there will be a response saying there are no commands registered for the user.
+
+# GET `/api/accountinfo`
+
+This endpoint is a GET endpoint where you pass the API key in a header with a key of apiKey. It will return information about the user in a JSON format.
+
+ 
